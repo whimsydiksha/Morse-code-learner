@@ -40,3 +40,9 @@ Output: `... --- ...`
 - Support numbers and punctuation
 - Play the sound of each letter
 - A quiz mode for practising
+
+## Author
+
+Diksha Tayade ([@whimsydiksha](https://github.com/whimsydiksha))
+
+Built with help from Claude, an AI assistant made by Anthropic.
